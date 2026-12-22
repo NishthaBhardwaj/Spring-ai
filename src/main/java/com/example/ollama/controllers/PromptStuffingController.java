@@ -1,5 +1,6 @@
 package com.example.ollama.controllers;
 
+import com.example.ollama.advisors.TokenUsageAuditAdvisor;
 import org.springframework.ai.chat.client.ChatClient;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.core.io.Resource;
